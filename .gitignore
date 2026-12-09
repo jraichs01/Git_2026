@@ -1,0 +1,3 @@
+# Ignorar carpeta de compilació i fitxers bytecode
+bin/
+*.class
